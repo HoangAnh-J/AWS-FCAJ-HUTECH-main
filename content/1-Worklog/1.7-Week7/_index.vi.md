@@ -1,31 +1,31 @@
 ---
-title: "Nhật ký làm việc Tuần 7"
+title: "Nhật ký công việc Tuần 7"
 date: 2026-07-09
 weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
-### Mục tiêu Tuần 7:
+### Mục tiêu tuần 7
 
-* Nghiên cứu và áp dụng mô hình kiến trúc hướng sự kiện (Event-Driven Architecture) trong việc liên kết các thành phần hệ thống.
-* Tìm hiểu và thực hành các giải pháp bảo mật nâng cao bao gồm quản lý khóa mã hóa dữ liệu và tường lửa bảo vệ ứng dụng web trên AWS.
+- Tìm hiểu về kiến trúc hướng sự kiện (Event-Driven Architecture) với Amazon SQS (Message Queue) và Amazon SNS (Notification).
+- Nghiên cứu giải pháp bảo mật và quản lý khóa mã hóa dữ liệu với AWS Key Management Service (AWS KMS).
+- Tìm hiểu AWS Shield và các giải pháp bảo vệ hệ thống trước các cuộc tấn công từ chối dịch vụ phân tán (DDoS).
+- Thực hành cấu hình AWS Web Application Firewall (AWS WAF) để bảo vệ ứng dụng web trước các cuộc tấn công phổ biến.
 
-### Công việc thực hiện trong tuần:
-| Ngày | Nhiệm vụ | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Tìm hiểu về kiến trúc hướng sự kiện (Event-Driven Architecture) <br> - Nghiên cứu dịch vụ Amazon SQS (Simple Queue Service): <br>&emsp; + Cơ chế hoạt động của Message Queue <br>&emsp; + Phân biệt Standard Queue và FIFO Queue | 01/06/2026  | 01/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 3   | - Nghiên cứu dịch vụ Amazon SNS (Simple Notification Service): <br>&emsp; + Mô hình Pub/Sub (Publish/Subscribe) <br>&emsp; + Cách cấu hình Topics và Subscriptions <br> - Thực hành kết hợp SQS và SNS để tối ưu luồng xử lý | 02/06/2026 | 02/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Nghiên cứu giải pháp bảo mật và quản lý khóa mã hóa dữ liệu: <br>&emsp; + Dịch vụ AWS KMS (Key Management Service) <br>&emsp; + Phân biệt giữa Customer Managed Keys và AWS Managed Keys <br>&emsp; + Cơ chế mã hóa Envelope Encryption | 03/06/2026 | 03/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu giải pháp bảo vệ ứng dụng web nâng cao: <br>&emsp; + Dịch vụ tường lửa ứng dụng AWS WAF (Web Application Firewall) <br>&emsp; + Cách cấu hình Web ACLs, Rules và các bộ quy tắc bảo mật tự động (Managed Rules) | 04/06/2026 | 04/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - Thực hành tổng hợp: <br>&emsp; + Cấu hình AWS WAF để ngăn chặn các cuộc tấn công phổ biến như SQL Injection, Cross-Site Scripting (XSS) <br>&emsp; + Thiết lập mã hóa dữ liệu lưu trữ trên Amazon S3 sử dụng khóa tạo từ AWS KMS | 05/06/2026 | 05/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
+### Các công việc thực hiện trong tuần
 
-### Kết quả đạt được trong Tuần 7:
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| ----- | --------- | ------------ | --------------- | ------------------ |
+| 2 | - Tìm hiểu kiến trúc hướng sự kiện (Event-Driven Architecture).<br>- Nghiên cứu cách hoạt động của Amazon SQS (Simple Queue Service) và Amazon SNS (Simple Notification Service) trong việc trao đổi thông điệp giữa các thành phần của hệ thống. | 01/06/2026 | 01/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 3 | - Thực hành tích hợp Amazon SQS với Amazon SNS.<br>- Tìm hiểu cơ chế giao tiếp bất đồng bộ (Asynchronous Communication) giữa các dịch vụ trong hệ thống phân tán. | 02/06/2026 | 02/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 4 | - Nghiên cứu AWS Key Management Service (AWS KMS).<br>- Thực hành tạo, quản lý và sử dụng khóa mã hóa để bảo vệ dữ liệu trên các dịch vụ AWS. | 03/06/2026 | 03/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 5 | - Tìm hiểu AWS Shield và các cơ chế bảo vệ hệ thống trước các cuộc tấn công DDoS.<br>- Nghiên cứu vai trò của AWS Shield trong việc nâng cao tính sẵn sàng và an toàn của hệ thống. | 04/06/2026 | 04/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 6 | - Thực hành cấu hình AWS Web Application Firewall (AWS WAF).<br>- Tạo Web ACL và các quy tắc bảo mật nhằm bảo vệ ứng dụng web trước các cuộc tấn công phổ biến như SQL Injection (SQLi) và Cross-Site Scripting (XSS). | 05/06/2026 | 05/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
-Thấu hiểu tư duy thiết kế hệ thống bất đồng bộ (Asynchronous) thông qua việc sử dụng hàng đợi tin nhắn Amazon SQS và dịch vụ thông báo Amazon SNS.
+### Kết quả đạt được trong tuần 7
 
-Nắm vững các phương thức mã hóa dữ liệu cả khi lưu trữ (At Rest) lẫn khi truyền tải (In Transit) bằng cách làm chủ dịch vụ quản lý khóa AWS KMS.
-
-Triển khai thành công lớp bảo mật tường lửa AWS WAF, bảo vệ tài nguyên ứng dụng web khỏi các lỗ hổng bảo mật nghiêm trọng trong danh mục OWASP Top 10.
-
-Nâng cao khả năng phối hợp giữa các dịch vụ thông báo và lưu trữ để xây dựng một kiến trúc hạ tầng đám mây an toàn, bảo mật và có tính sẵn sàng cao.
+- Hiểu được nguyên lý hoạt động của kiến trúc hướng sự kiện (Event-Driven Architecture) và cách sử dụng Amazon SQS, Amazon SNS để xây dựng cơ chế giao tiếp bất đồng bộ giữa các thành phần của hệ thống.
+- Nắm được cách sử dụng AWS Key Management Service (AWS KMS) để quản lý khóa mã hóa và bảo vệ dữ liệu trên các dịch vụ AWS.
+- Hiểu được vai trò của AWS Shield trong việc bảo vệ hệ thống trước các cuộc tấn công từ chối dịch vụ phân tán (DDoS), góp phần nâng cao tính sẵn sàng của ứng dụng.
+- Thực hành cấu hình AWS WAF, xây dựng các quy tắc bảo mật và Web ACL để bảo vệ ứng dụng web trước các lỗ hổng và hình thức tấn công phổ biến như SQL Injection (SQLi) và Cross-Site Scripting (XSS).

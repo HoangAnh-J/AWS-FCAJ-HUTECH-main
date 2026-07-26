@@ -6,26 +6,30 @@ chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-### Week 2 Objectives:
+### Week 2 Objectives
 
-* Understand and practice deploying virtual servers and setting up cloud development environments.
-* Master cloud data storage concepts and hosting static websites on AWS.
+* Practice launching, configuring, and managing Amazon EC2 instances.
+* Learn how to configure IAM Roles for EC2 and work with the AWS Cloud9 development environment.
+* Understand Amazon S3 for cloud storage and static website hosting.
+* Learn how AWS Support assists users in resolving technical issues.
+* Strengthen knowledge of AWS Identity and Access Management (IAM).
+* Reinforce fundamental networking concepts with Amazon Virtual Private Cloud (VPC).
 
-### Tasks to be carried out this week:
+### Tasks to be carried out this week
+
 | Day | Task | Start Date | Completion Date | Reference Material |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Learn about AWS IAM (Identity and Access Management) to manage users, groups, and permissions. <br> - Practice setting up Multi-Factor Authentication (MFA) for Root and IAM accounts. | 27/04/2026  | 27/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 3   | - Study Amazon EC2 fundamentals: Instance types, Amazon Machine Images (AMI), and Elastic Block Store (EBS) volumes. <br> - Practice launching, configuring, and connecting to an EC2 instance via SSH. | 28/04/2026 | 28/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Configure specific IAM Roles for EC2 instances to authorize secure access to other AWS services without using Access Keys. <br> - Get acquainted with and set up the cloud-based IDE using AWS Cloud9. | 29/04/2026 | 29/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Study object storage concepts with Amazon S3 (Understand Buckets, Objects, and Permissions / Policies). | 30/04/2026 | 30/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - Practice uploading data to Amazon S3, configuring Bucket Policies, and deploying a live static HTML/CSS website using S3 Static Website Hosting. | 01/05/2026 | 01/05/2026      | <https://cloudjourney.awsstudygroup.com/> |
+| --- | --- | --- | --- | --- |
+| 2 | - Practice launching, configuring, and managing Amazon EC2 instances.<br>- Learn about instance types, Amazon Machine Images (AMI), and Elastic Block Store (EBS). | 27/04/2026 | 27/04/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 3 | - Configure IAM Roles for Amazon EC2 to securely access AWS services.<br>- Explore and practice using the AWS Cloud9 cloud-based development environment. | 28/04/2026 | 28/04/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 4 | - Study Amazon S3 storage concepts, including Buckets, Objects, and Bucket Policies.<br>- Practice uploading files and hosting a static website on Amazon S3. | 29/04/2026 | 29/04/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 5 | - Learn about AWS Support plans and available support services.<br>- Understand how to create support cases and access AWS documentation. | 30/04/2026 | 30/04/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 6 | - Review AWS Identity and Access Management (IAM).<br>- Reinforce Amazon VPC networking concepts, including Subnets, Route Tables, and Internet Gateways through hands-on practice. | 01/05/2026 | 01/05/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
-### Week 2 Achievements:
+### Week 2 Achievements
 
-Mastered the Principle of Least Privilege by successfully creating and managing secure IAM Users, Groups, and custom Policies.
-
-Successfully deployed and managed virtual servers (EC2 instances) and understood how to attach block storage volumes (EBS) for resource scaling.
-
-Familiarized with the cloud-based development environment using AWS Cloud9 IDE for running and deploying cloud applications.
-
-Successfully initialized Amazon S3 buckets, configured web-accessible policies, and hosted a functional static website securely on the public internet.
+- Successfully launched, configured, and managed Amazon EC2 instances.
+- Configured IAM Roles for EC2 and gained practical experience using the AWS Cloud9 development environment.
+- Understood Amazon S3 storage concepts and successfully deployed a static website using Amazon S3 Static Website Hosting.
+- Learned how AWS Support services help users troubleshoot technical issues and manage AWS resources effectively.
+- Strengthened knowledge of AWS Identity and Access Management (IAM) by managing users, roles, and permissions.
+- Reinforced fundamental networking concepts in Amazon VPC, including VPCs, Subnets, Route Tables, and Internet Gateways.

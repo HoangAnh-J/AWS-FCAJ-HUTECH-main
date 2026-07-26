@@ -1,31 +1,32 @@
 ---
-title: "Nhật ký làm việc Tuần 8"
+title: "Nhật ký công việc Tuần 8"
 date: 2026-07-09
 weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-### Mục tiêu Tuần 8:
+### Mục tiêu tuần 8
 
-* Nghiên cứu và thực hành xây dựng ứng dụng dựa trên kiến trúc không máy chủ (Serverless Architecture) hoàn chỉnh.
-* Tìm hiểu giải pháp quản lý danh tính người dùng và tăng tốc phân phối nội dung toàn cầu trên AWS.
+- Tìm hiểu chuyên sâu về kiến trúc Serverless với AWS Lambda và Amazon API Gateway.
+- Nghiên cứu dịch vụ Amazon Cognito để quản lý định danh, xác thực và phân quyền người dùng.
+- Thực hành cấu hình Amazon CloudFront nhằm tăng tốc độ phân phối nội dung và tối ưu hiệu năng hệ thống.
+- Thực hành xây dựng API Serverless và tích hợp với AWS Lambda.
 
-### Công việc thực hiện trong tuần:
-| Ngày | Nhiệm vụ | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Nghiên cứu chuyên sâu về AWS Lambda: <br>&emsp; + Cơ chế hoạt động và Trigger <br>&emsp; + Tìm hiểu về Lambda Layers <br>&emsp; + Cách tối ưu hóa thời gian Cold Start | 08/06/2026  | 08/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 3   | - Tìm hiểu dịch vụ Amazon API Gateway: <br>&emsp; + Cấu hình REST API và HTTP API <br>&emsp; + Thiết lập cơ chế kiểm soát truy cập (Authorizers) <br>&emsp; + Cấu hình giới hạn lưu lượng (Throttling) | 09/06/2026 | 09/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Nghiên cứu dịch vụ quản lý định danh Amazon Cognito: <br>&emsp; + Tìm hiểu và cấu hình User Pools <br>&emsp; + Tìm hiểu và cấu hình Identity Pools để xác thực người dùng | 10/06/2026 | 10/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu mạng lưới phân phối nội dung Amazon CloudFront (CDN): <br>&emsp; + Cơ chế lưu bộ nhớ đệm tại các Edge Location <br>&emsp; + Tích hợp chứng chỉ bảo mật với AWS Certificate Manager (ACM) | 11/06/2026 | 11/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - Thực hành tổng hợp: <br>&emsp; + Triển khai một hệ thống Serverless hoàn chỉnh <br>&emsp; + Sử dụng API Gateway tiếp nhận request và kích hoạt Lambda xử lý dữ liệu <br>&emsp; + Lưu trữ vào DynamoDB và bảo mật ứng dụng bằng Cognito | 12/06/2026 | 12/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
+### Các công việc thực hiện trong tuần
 
-### Kết quả đạt được trong Tuần 8:
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| ----- | --------- | ------------ | --------------- | ------------------ |
+| 2 | - Tìm hiểu kiến trúc Serverless trên AWS.<br>- Nghiên cứu nguyên lý hoạt động của AWS Lambda và cách xử lý các sự kiện (Event) để thực thi hàm. | 08/06/2026 | 08/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 3 | - Tìm hiểu Amazon API Gateway.<br>- Thực hành tạo và quản lý API, tích hợp API Gateway với AWS Lambda để xử lý yêu cầu từ người dùng. | 09/06/2026 | 09/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 4 | - Nghiên cứu Amazon Cognito.<br>- Tìm hiểu cách quản lý người dùng, xác thực (Authentication) và phân quyền (Authorization) cho ứng dụng trên AWS. | 10/06/2026 | 10/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 5 | - Tìm hiểu Amazon CloudFront và mô hình mạng phân phối nội dung (Content Delivery Network - CDN).<br>- Thực hành cấu hình CloudFront để tăng tốc độ truy cập và tối ưu hiệu năng của ứng dụng. | 11/06/2026 | 11/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 6 | - Thực hành xây dựng API Serverless bằng Amazon API Gateway và AWS Lambda.<br>- Kiểm thử quá trình xử lý yêu cầu, thực thi Lambda và đánh giá hoạt động của hệ thống. | 12/06/2026 | 12/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
-Hiểu rõ tư duy thiết kế hệ thống Serverless, biết cách viết và đóng gói mã nguồn tối ưu cho các hàm AWS Lambda xử lý logic nghiệp vụ.
+### Kết quả đạt được trong tuần 8
 
-Cấu hình thành công hệ thống API Gateway làm cổng kết nối bảo mật, điều hướng dữ liệu mượt mà từ ứng dụng client xuống các dịch vụ backend.
-
-Làm chủ dịch vụ Amazon Cognito, giải quyết được bài toán đăng ký, đăng nhập và bảo mật phân quyền đa lớp cho người dùng cuối một cách an toàn.
-
-Hiểu rõ cơ chế hoạt động của Amazon CloudFront giúp tối ưu hóa tốc độ tải trang, giảm độ trễ (latency) cho ứng dụng web khi phân phối ra Internet toàn cầu.
+- Hiểu được nguyên lý hoạt động của kiến trúc Serverless và cách sử dụng AWS Lambda để xây dựng các ứng dụng hướng sự kiện.
+- Thực hành thành công việc xây dựng và tích hợp API Serverless bằng Amazon API Gateway và AWS Lambda.
+- Nắm được cách sử dụng Amazon Cognito để quản lý định danh người dùng, xác thực và phân quyền truy cập cho ứng dụng.
+- Cấu hình Amazon CloudFront nhằm tăng tốc độ phân phối nội dung, giảm độ trễ và cải thiện hiệu năng của hệ thống.
+- Xây dựng và kiểm thử hoàn chỉnh quy trình xử lý API Serverless, góp phần nâng cao kỹ năng phát triển ứng dụng theo kiến trúc Cloud Native trên nền tảng AWS.

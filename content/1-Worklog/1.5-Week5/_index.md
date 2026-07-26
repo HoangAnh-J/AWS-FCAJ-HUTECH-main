@@ -6,26 +6,27 @@ chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-### Week 5 Objectives:
+### Week 5 Objectives
 
-* Understand cloud migration methodologies and strategies (The 6 Rs) to transition workloads to AWS.
-* Learn how to discover existing on-premises infrastructure and perform secure database migrations.
+* Learn cloud migration methods and strategies for migrating enterprise systems to AWS.
+* Practice using AWS Application Discovery Service to assess existing infrastructure.
+* Study AWS Database Migration Service (AWS DMS) for secure database migration.
+* Analyze migration strategies including Rehost, Replatform, Refactor, Retire, Retain, and Repurchase.
 
-### Tasks to be carried out this week:
+### Tasks to be carried out this week
+
 | Day | Task | Start Date | Completion Date | Reference Material |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Learn about AWS Cloud Migration concepts, frameworks, and the 6 Rs migration strategies (Rehost, Replatform, Refactor, etc.). | 18/05/2026  | 18/05/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 3   | - Study AWS Application Discovery Service to inventory and gather performance data from on-premises servers. | 19/05/2026 | 19/05/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Learn about AWS Database Migration Service (DMS) and AWS Schema Conversion Tool (SCT) for database migration. | 20/05/2026 | 20/05/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Explore continuous data replication methods and minimizing downtime during database transitions. | 21/05/2026 | 21/05/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - Practice setting up an AWS DMS replication instance and configuring basic source-to-target database migration tasks. | 22/05/2026 | 22/05/2026      | <https://cloudjourney.awsstudygroup.com/> |
+| --- | --- | --- | --- | --- |
+| 2 | - Study cloud migration concepts and enterprise migration strategies.<br>- Learn the AWS migration framework and migration best practices. | 18/05/2026 | 18/05/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 3 | - Practice using AWS Application Discovery Service to discover on-premises infrastructure.<br>- Collect server inventory and dependency information for migration planning. | 19/05/2026 | 19/05/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 4 | - Study AWS Database Migration Service (AWS DMS).<br>- Learn how to migrate databases securely with minimal downtime. | 20/05/2026 | 20/05/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 5 | - Analyze the six cloud migration strategies: Rehost, Replatform, Refactor, Retire, Retain, and Repurchase.<br>- Compare the advantages and suitable use cases of each migration strategy. | 21/05/2026 | 21/05/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 6 | - Practice configuring AWS DMS migration tasks.<br>- Simulate database migration from a source database to a target database and monitor the migration process. | 22/05/2026 | 22/05/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
-### Week 5 Achievements:
+### Week 5 Achievements
 
-Mastered the 6 Rs migration pathways to analyze and choose the appropriate strategy for moving various enterprise workloads to the cloud.
-
-Understood how to effectively inventory on-premises server environments and map system dependencies using AWS Application Discovery Service.
-
-Grasped the mechanism of homogeneous and heterogeneous database migrations using AWS SCT and AWS DMS.
-
-Successfully initialized an AWS DMS replication instance, configured source/target endpoint connections, and monitored data migration tasks.
+- Understood cloud migration methodologies and enterprise migration planning on AWS.
+- Gained practical experience using AWS Application Discovery Service to collect infrastructure information and prepare migration plans.
+- Learned how AWS Database Migration Service (AWS DMS) performs secure and efficient database migration with minimal downtime.
+- Analyzed the six migration strategies: Rehost, Replatform, Refactor, Retire, Retain, and Repurchase, and identified appropriate scenarios for each approach.
+- Successfully configured basic AWS DMS migration tasks and monitored the database migration process.

@@ -6,26 +6,27 @@ chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-### Week 8 Objectives:
+### Week 8 Objectives
 
-* Research and practice building end-to-end cloud applications using Serverless Architecture.
-* Explore user identity management solutions and global content delivery networks on AWS.
+* Explore Serverless Architecture using AWS Lambda and Amazon API Gateway.
+* Learn Amazon Cognito for user identity management, authentication, and authorization.
+* Practice configuring Amazon CloudFront to improve content delivery performance.
+* Build and deploy Serverless APIs integrated with AWS Lambda.
 
-### Tasks to be carried out this week:
+### Tasks to be carried out this week
+
 | Day | Task | Start Date | Completion Date | Reference Material |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - In-depth study of AWS Lambda: <br>&emsp; + Understand core operational workflows and Event Triggers <br>&emsp; + Learn about modular packaging with Lambda Layers <br>&emsp; + Explore optimization methods to mitigate Cold Starts | 08/06/2026  | 08/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 3   | - Study Amazon API Gateway services: <br>&emsp; + Configure REST APIs and HTTP APIs <br>&emsp; + Implement access control mechanisms using custom Authorizers <br>&emsp; + Setup request rate limits via Throttling | 09/06/2026 | 09/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Research Amazon Cognito identity management: <br>&emsp; + Explore and configure User Pools for directory management <br>&emsp; + Setup Identity Pools to provision secure AWS access authorizations | 10/06/2026 | 10/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn about Amazon CloudFront Content Delivery Network (CDN): <br>&emsp; + Study data caching mechanisms across global Edge Locations <br>&emsp; + Integrate secure SSL certificates using AWS Certificate Manager (ACM) | 11/06/2026 | 11/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - Hands-on Lab: <br>&emsp; + Deploy a fully functional end-to-end Serverless stack <br>&emsp; + Utilize API Gateway to ingest requests and trigger AWS Lambda functions <br>&emsp; + Persist records into DynamoDB and secure the application using Cognito | 12/06/2026 | 12/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
+| --- | --- | --- | --- | --- |
+| 2 | - Study Serverless Architecture concepts.<br>- Learn how AWS Lambda executes functions in response to events and understand its core features. | 08/06/2026 | 08/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 3 | - Explore Amazon API Gateway.<br>- Learn how to create and manage APIs and integrate them with AWS Lambda. | 09/06/2026 | 09/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 4 | - Study Amazon Cognito for user identity management.<br>- Learn user authentication, authorization, and secure access management for applications. | 10/06/2026 | 10/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 5 | - Learn Amazon CloudFront and Content Delivery Network (CDN) concepts.<br>- Practice configuring CloudFront to accelerate content delivery and improve application performance. | 11/06/2026 | 11/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 6 | - Practice building a Serverless API using Amazon API Gateway and AWS Lambda.<br>- Test API requests, Lambda execution, and overall application functionality. | 12/06/2026 | 12/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
-### Week 8 Achievements:
+### Week 8 Achievements
 
-Mastered Serverless architecture design principles, effectively writing and bundling optimized business logic for AWS Lambda executions.
-
-Successfully provisioned Amazon API Gateway as a secure access point, smoothly routing incoming client application traffic to backend services.
-
-Gained hands-on proficiency with Amazon Cognito, seamlessly solving end-user enrollment, login flows, and multi-layered access permissions.
-
-Understood how Amazon CloudFront handles content caching behaviors to optimize page loading speeds and minimize network latency globally.
+- Understood the principles of Serverless Architecture and gained practical experience with AWS Lambda for building event-driven applications.
+- Successfully created and integrated Serverless APIs using Amazon API Gateway and AWS Lambda.
+- Learned how Amazon Cognito manages user authentication, authorization, and identity securely for cloud applications.
+- Configured Amazon CloudFront to optimize content delivery, reduce latency, and improve application performance.
+- Built and tested a complete Serverless API workflow, strengthening practical knowledge of modern cloud-native application development.

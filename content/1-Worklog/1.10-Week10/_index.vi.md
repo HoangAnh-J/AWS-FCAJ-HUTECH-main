@@ -1,31 +1,31 @@
 ---
-title: "Nhật ký làm việc Tuần 10"
+title: "Nhật ký công việc Tuần 10"
 date: 2026-07-09
 weight: 10
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
 
-### Mục tiêu Tuần 10:
+### Mục tiêu tuần 10
 
-* Nghiên cứu và ứng dụng phương pháp Quản lý hạ tầng bằng mã nguồn (Infrastructure as Code - IaC) để tự động hóa việc khởi tạo tài nguyên.
-* Tìm hiểu giải pháp giám sát an ninh hệ thống, phát hiện lỗ hổng và quản lý tuân thủ tiêu chuẩn bảo mật trên AWS.
+- Nghiên cứu giải pháp Quản lý hạ tầng bằng mã (Infrastructure as Code - IaC) thông qua AWS CloudFormation và AWS Cloud Development Kit (AWS CDK).
+- Tìm hiểu các dịch vụ giám sát an ninh và quét lỗ hổng tự động với Amazon GuardDuty và Amazon Inspector.
+- Thực hành cấu hình AWS Config để theo dõi lịch sử thay đổi cấu hình tài nguyên và đánh giá mức độ tuân thủ các tiêu chuẩn bảo mật.
+- Kiểm tra và đánh giá các lỗ hổng bảo mật theo các khuyến nghị của AWS Security Hub.
 
-### Công việc thực hiện trong tuần:
-| Ngày | Nhiệm vụ | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Tìm hiểu dịch vụ Quản lý hạ tầng bằng mã nguồn AWS CloudFormation: <br>&emsp; + Khái niệm về Templates, Stacks và Change Sets <br>&emsp; + Cách viết cấu trúc file cấu hình bằng định dạng YAML/JSON | 22/06/2026  | 22/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 3   | - Nghiên cứu bộ công cụ phát triển đám mây AWS Cloud Development Kit (CDK): <br>&emsp; + Khái niệm về Constructs và Stacks trong CDK <br>&emsp; + Cách sử dụng ngôn ngữ lập trình (TypeScript/Python) để định nghĩa hạ tầng | 23/06/2026 | 23/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tìm hiểu các dịch vụ giám sát an ninh và phát hiện mối đe dọa tự động: <br>&emsp; + Dịch vụ phân tích nhật ký hành vi và phát hiện mã độc Amazon GuardDuty <br>&emsp; + Dịch vụ tự động quét lỗ hổng bảo mật Amazon Inspector | 24/06/2026 | 24/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Nghiên cứu giải pháp quản lý cấu hình và đánh giá mức độ tuân thủ: <br>&emsp; + Dịch vụ ghi vết lịch sử thay đổi tài nguyên AWS Config <br>&emsp; + Thiết lập các quy tắc (AWS Config Rules) để tự động hóa kiểm tra an toàn hệ thống | 25/06/2026 | 25/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - Thực hành tổng hợp: <br>&emsp; + Viết một kịch bản AWS CDK để tự động khởi tạo một mô hình mạng VPC và cụm máy chủ EC2 hoàn chỉnh <br>&emsp; + Cấu hình kích hoạt Amazon GuardDuty để giám sát các hành vi truy cập bất thường vào hệ thống vừa tạo | 26/06/2026 | 26/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
+### Các công việc thực hiện trong tuần
 
-### Kết quả đạt được trong Tuần 10:
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| ----- | --------- | ------------ | --------------- | ------------------ |
+| 2 | - Nghiên cứu giải pháp Quản lý hạ tầng bằng mã (Infrastructure as Code - IaC) với AWS CloudFormation.<br>- Tìm hiểu cách xây dựng Template và tự động triển khai hạ tầng trên AWS. | 22/06/2026 | 22/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 3 | - Tìm hiểu AWS Cloud Development Kit (AWS CDK).<br>- Thực hành định nghĩa hạ tầng bằng ngôn ngữ lập trình và tự động hóa quá trình triển khai tài nguyên trên AWS. | 23/06/2026 | 23/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 4 | - Nghiên cứu Amazon GuardDuty và Amazon Inspector.<br>- Tìm hiểu cơ chế giám sát an ninh, phát hiện mối đe dọa và tự động quét lỗ hổng bảo mật trong môi trường AWS. | 24/06/2026 | 24/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 5 | - Thực hành cấu hình AWS Config.<br>- Theo dõi lịch sử thay đổi cấu hình tài nguyên và kiểm tra mức độ tuân thủ các chính sách, tiêu chuẩn bảo mật trên AWS. | 25/06/2026 | 25/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 6 | - Tìm hiểu AWS Security Hub.<br>- Kiểm tra, đánh giá các lỗ hổng bảo mật và áp dụng các khuyến nghị nhằm nâng cao mức độ an toàn cho hệ thống trên AWS. | 26/06/2026 | 26/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
-Hiểu rõ tư duy tự động hóa hạ tầng (IaC), có khả năng xây dựng và tái sử dụng các bản thiết kế hệ thống thông qua AWS CloudFormation.
+### Kết quả đạt được trong tuần 10
 
-Thành thạo việc sử dụng AWS CDK để lập trình và khởi tạo tài nguyên Cloud bằng ngôn ngữ lập trình quen thuộc, giúp tối ưu hóa tốc độ triển khai dự án.
-
-Nắm vững cơ chế hoạt động của Amazon GuardDuty và Amazon Inspector trong việc chủ động quét lỗ hổng, phát hiện sớm các nguy cơ tấn công mạng.
-
-Làm chủ dịch vụ AWS Config giúp kiểm soát toàn bộ lịch sử thay đổi cấu hình tài nguyên, đảm bảo hệ thống luôn tuân thủ các quy chuẩn bảo mật nghiêm ngặt.
+- Hiểu được nguyên lý của Quản lý hạ tầng bằng mã (Infrastructure as Code - IaC) và thực hành triển khai tài nguyên bằng AWS CloudFormation và AWS CDK.
+- Nắm được cách sử dụng Amazon GuardDuty và Amazon Inspector để giám sát an ninh, phát hiện các mối đe dọa và đánh giá lỗ hổng bảo mật trong môi trường AWS.
+- Thực hành cấu hình AWS Config để theo dõi lịch sử thay đổi cấu hình tài nguyên và kiểm tra mức độ tuân thủ các tiêu chuẩn bảo mật.
+- Sử dụng AWS Security Hub để tổng hợp các cảnh báo bảo mật, đánh giá các lỗ hổng của hệ thống và áp dụng các khuyến nghị của AWS nhằm tăng cường an toàn cho hạ tầng đám mây.

@@ -6,21 +6,19 @@ chapter: false
 pre: " <b> 3.2. </b> "
 ---
 
+# Implementing Microservices for the Smart Parking System on AWS
 
+After completing the overall architecture design, the next step was implementing the Smart Parking System using a microservices architecture. Instead of placing all business logic into a single application, each core function was separated into an independent service running on Amazon Elastic Container Service (Amazon ECS).
 
-# Building a Cloud-Native Microservices Architecture for Smart Parking on AWS
-
-Modern smart parking systems must process multiple business functions simultaneously, including user authentication, parking slot management, booking, payment, notifications, and IoT data synchronization. Implementing all these functions in a single monolithic application makes the system difficult to scale, maintain, and deploy.
-
-To overcome these challenges, the Smart Parking System adopts a **Cloud-Native Microservices Architecture** running on **Amazon Elastic Container Service (Amazon ECS)**. Each business function is deployed as an independent microservice while communication between services is handled using AWS event-driven services.
+This approach improves maintainability, allows services to scale independently, and makes future feature development much easier.
 
 ---
 
-## Architecture Overview
+## Microservices Design
 
-Instead of building one large application, the Smart Parking System is divided into several independent microservices.
+The Smart Parking System is divided into several business services, each responsible for a specific function.
 
-The core services include:
+The main services include:
 
 - Authentication Service
 - User Service
@@ -29,119 +27,120 @@ The core services include:
 - Payment Service
 - Notification Service
 
-Each microservice focuses on a single business capability and communicates through events instead of direct service-to-service calls.
-
-This architecture improves flexibility, simplifies deployment, and allows each service to scale independently.
+Every service is packaged as a Docker container and deployed independently on Amazon ECS.
 
 ---
 
-## Why Microservices?
+## Why Use Microservices?
 
-Microservices provide several important advantages for cloud-native applications.
+A microservices architecture offers several advantages compared with a traditional monolithic application.
 
-Benefits include:
+Some key benefits are:
 
-- Independent deployment of each service.
-- Better scalability under heavy workloads.
-- Easier maintenance and upgrades.
-- Improved fault isolation.
-- Faster development for multiple teams.
+- Independent deployment of services.
+- Flexible horizontal scaling.
+- Easier maintenance and troubleshooting.
+- Better fault isolation.
+- Faster feature development.
 
-All backend services are deployed inside an **Amazon ECS Cluster** located in a **Private Subnet**, preventing direct access from the Internet.
+Because every service focuses on only one responsibility, updates can be deployed without affecting the rest of the system.
 
 ---
 
-## Core Business Services
+## Authentication Service
 
-### Authentication Service
+The Authentication Service is responsible for user identity and access control.
 
-The Authentication Service manages:
+Its responsibilities include:
 
 - User registration
 - User login
-- JWT authentication
-- Authorization
+- JWT token generation
+- Authentication and authorization
 
-Every request must be authenticated before accessing protected resources.
-
----
-
-### User Service
-
-The User Service manages:
-
-- User profiles
-- Vehicle information
-- Booking history
-- Payment history
+Only authenticated users are allowed to access protected APIs.
 
 ---
 
-### Parking Service
+## User Service
 
-Parking Service is the core business component of the Smart Parking platform.
+The User Service manages customer information throughout the application.
 
-Responsibilities include:
+Typical functions include:
 
-- Parking lot management
-- Parking slot availability
-- Occupancy status updates
-- Synchronization with AWS IoT Core
+- Managing user profiles
+- Managing vehicle information
+- Viewing booking history
+- Viewing payment history
 
-Whenever an IoT device detects a vehicle entering or leaving the parking lot, the Parking Service updates the parking status inside Amazon RDS.
+This service centralizes all customer-related information.
 
 ---
 
-### Booking Service
+## Parking Service
 
-Booking Service manages parking reservations.
+Parking Service manages parking operations in real time.
+
+Its main responsibilities are:
+
+- Managing parking lots
+- Tracking parking slot availability
+- Updating parking status
+- Receiving data from AWS IoT Core
+
+Whenever a vehicle enters or exits the parking lot, the parking status is automatically updated.
+
+---
+
+## Booking Service
+
+The Booking Service processes parking reservations.
+
+Its responsibilities include:
+
+- Creating bookings
+- Canceling reservations
+- Checking parking availability
+- Generating QR Codes
+
+After a reservation is completed, the service publishes an event for further processing.
+
+---
+
+## Payment Service
+
+The Payment Service processes financial transactions.
 
 Functions include:
 
-- Reserve parking slots
-- Cancel bookings
-- Check slot availability
-- Generate QR Codes
+- Recording payments
+- Managing transaction history
+- Storing billing information
 
-After a booking is successfully created, the service publishes an event for downstream processing.
-
----
-
-### Payment Service
-
-Payment Service handles:
-
-- Online payments
-- Transaction history
-- Billing information
-
-The architecture can easily integrate with payment gateways such as:
-
-- VNPay
-- Stripe
-- PayPal
-- MoMo
+The architecture also supports integration with third-party payment gateways such as VNPay, Stripe, PayPal, or MoMo.
 
 ---
 
-### Notification Service
+## Notification Service
 
-Notification Service sends notifications to users, including:
+The Notification Service informs users about important events occurring in the system.
+
+Typical notifications include:
 
 - Booking confirmation
 - Payment confirmation
 - QR Code delivery
-- Parking status notifications
+- Parking status updates
 
 Notifications are delivered through Amazon SNS and Amazon SES.
 
 ---
 
-## Event-Driven Communication
+## Communication Between Services
 
-Rather than calling each other directly, all services communicate using an **Event-Driven Architecture**.
+Instead of allowing services to communicate directly, the Smart Parking System uses an event-driven communication model.
 
-A typical workflow is shown below:
+The communication flow is:
 
 Booking Service
 
@@ -155,90 +154,68 @@ AWS Lambda
 
 ↓
 
+Amazon SQS
+
+↓
+
 Notification Service
 
 ↓
 
-Amazon SES
+Amazon SNS / Amazon SES
 
-This approach significantly reduces service dependencies while improving scalability and system resilience.
-
----
-
-## Amazon EventBridge
-
-Amazon EventBridge acts as the central event bus of the platform.
-
-Typical events include:
-
-- BookingCreated
-- PaymentCompleted
-- VehicleCheckedIn
-- VehicleCheckedOut
-
-Each event is automatically routed to the appropriate service without requiring direct integration between microservices.
+This design reduces dependencies between services and improves the overall reliability of the application.
 
 ---
 
-## AWS Lambda
+## Event Processing
 
-AWS Lambda executes background tasks such as:
+Amazon EventBridge acts as the central event router.
 
-- QR Code generation
-- Data processing
-- Notification preparation
-- Business event handling
+Typical business events include:
 
-Because Lambda only runs when triggered, it helps reduce operational costs while supporting automatic scaling.
+- Booking Created
+- Payment Completed
+- Vehicle Checked In
+- Vehicle Checked Out
 
----
+AWS Lambda processes these events and performs background tasks without blocking user requests.
 
-## Amazon SQS
-
-Amazon Simple Queue Service (Amazon SQS) provides asynchronous message processing.
-
-During traffic spikes, requests are temporarily stored inside queues before processing.
-
-Using Amazon SQS provides:
-
-- Reliable message delivery
-- Better fault tolerance
-- Load balancing
-- Improved scalability
+Amazon SQS temporarily stores messages when traffic increases, ensuring that no events are lost.
 
 ---
 
-## Amazon SNS and Amazon SES
+## Deployment on Amazon ECS
 
-After background processing is completed, Notification Service sends messages through:
+All backend services are deployed as Docker containers on Amazon ECS.
 
-- Amazon SNS
-- Amazon SES
+Using Amazon ECS provides several advantages:
 
-Users receive:
-
-- Booking confirmation emails
-- Payment confirmation emails
-- QR Codes
-- Parking notifications
-
----
-
-## Benefits of the Architecture
-
-Deploying Smart Parking with Amazon ECS and AWS event-driven services provides several advantages:
-
-- Independent scaling for each microservice.
-- Reduced coupling between services.
+- Simplified container management.
+- Automatic service recovery.
+- Flexible scaling.
 - High availability.
-- Better fault tolerance.
-- Lower infrastructure management effort.
-- Cost optimization using AWS managed services.
+- Seamless integration with other AWS services.
+
+This deployment model makes the application easier to operate while reducing infrastructure management effort.
+
+---
+
+## Advantages of the Solution
+
+The implemented architecture provides several practical benefits:
+
+- Independent deployment for every business service.
+- Better scalability under increasing workloads.
+- High system availability.
+- Improved fault tolerance.
+- Simplified maintenance and upgrades.
+- Efficient integration with AWS managed services.
 
 ---
 
 ## Conclusion
 
-By combining Amazon ECS, Amazon EventBridge, AWS Lambda, Amazon SQS, Amazon SNS, and Amazon SES, the Smart Parking System achieves a flexible, scalable, and highly available cloud-native architecture.
+Implementing the Smart Parking System with Amazon ECS and an event-driven microservices architecture creates a flexible and scalable cloud solution. By combining Amazon ECS, Amazon EventBridge, AWS Lambda, Amazon SQS, Amazon SNS, and Amazon SES, the system can efficiently process business operations while maintaining high availability and reliable communication between services.
 
-This design also provides a strong foundation for future enhancements such as AI-based license plate recognition, predictive parking analytics, and multi-region deployment.
+This architecture also provides a solid foundation for future enhancements, including intelligent parking analytics, AI-powered vehicle recognition, and multi-region deployment.

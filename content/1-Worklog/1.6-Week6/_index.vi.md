@@ -1,31 +1,31 @@
 ---
-title: "Nhật ký làm việc Tuần 6"
+title: "Nhật ký công việc Tuần 6"
 date: 2026-07-09
 weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
 
-### Mục tiêu Tuần 6:
+### Mục tiêu tuần 6
 
-* Khám phá các phương pháp tối ưu hóa hạ tầng đám mây về chi phí, hiệu năng, hiệu suất và độ tin cậy theo tiêu chuẩn tốt nhất từ AWS.
-* Tìm hiểu cách sử dụng các công cụ đánh giá tự động để giám sát, kiểm tra và cải thiện toàn diện môi trường đám mây.
+- Nghiên cứu các phương pháp và nguyên tắc tối ưu hóa hệ thống về chi phí và hiệu năng vận hành trên AWS.
+- Tìm hiểu kiến thức nâng cao về tính sẵn sàng (Reliability) và hiệu năng (Performance Efficiency).
+- Thực hành sử dụng AWS Trusted Advisor để phát hiện lỗi và đưa ra các khuyến nghị tối ưu hóa hệ thống.
+- Đánh giá kiến trúc hệ thống dựa trên AWS Well-Architected Framework.
 
-### Công việc thực hiện trong tuần:
-| Ngày | Nhiệm vụ | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Nghiên cứu 6 trụ cột của AWS Well-Architected Framework: <br>&emsp; + Tập trung sâu vào Cost Optimization (Tối ưu chi phí) <br>&emsp; + Tập trung sâu vào Performance Efficiency (Hiệu quả hiệu năng) | 25/05/2026  | 25/05/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 3   | - Tìm hiểu dịch vụ trợ lý ảo AWS Trusted Advisor: <br>&emsp; + Cách hệ thống tự động kiểm tra môi trường AWS <br>&emsp; + Phân tích các khuyến nghị cốt lõi theo thời gian thực | 26/05/2026 | 26/05/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Nghiên cứu các công cụ quản lý tài chính đám mây (Cloud Financial Management): <br>&emsp; + AWS Cost Explorer (Phân tích & Dự báo chi phí) <br>&emsp; + Sử dụng Cost Allocation Tags để gắn thẻ phân bổ | 27/05/2026 | 27/05/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu phương pháp tối ưu tài nguyên tự động: <br>&emsp; + Cách phát hiện và xử lý các máy chủ EC2 nhàn rỗi (Idle) <br>&emsp; + Xác định các ổ đĩa EBS có hiệu suất thấp hoặc không sử dụng | 28/05/2026 | 28/05/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - Thực hành đánh giá hạ tầng: <br>&emsp; + Tạo và thực hiện một bài đánh giá (Review) hệ thống bằng AWS Well-Architected Tool <br>&emsp; + Phân tích và áp dụng các khuyến nghị từ bảng điều khiển Trusted Advisor | 29/05/2026 | 29/05/2026      | <https://cloudjourney.awsstudygroup.com/> |
+### Các công việc thực hiện trong tuần
 
-### Kết quả đạt được trong Tuần 6:
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| ----- | --------- | ------------ | --------------- | ------------------ |
+| 2 | - Nghiên cứu các phương pháp và nguyên tắc tối ưu hóa hệ thống về chi phí và hiệu năng vận hành trên AWS.<br>- Tìm hiểu các kỹ thuật tối ưu tài nguyên và giảm chi phí sử dụng dịch vụ. | 25/05/2026 | 25/05/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 3 | - Tìm hiểu kiến thức nâng cao về tính sẵn sàng (Reliability) và hiệu năng (Performance Efficiency).<br>- Nghiên cứu các giải pháp nâng cao khả năng chịu lỗi và tối ưu hiệu suất hệ thống trên AWS. | 26/05/2026 | 26/05/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 4 | - Thực hành sử dụng AWS Trusted Advisor để kiểm tra hệ thống.<br>- Phân tích các khuyến nghị nhằm tối ưu chi phí, hiệu năng, bảo mật và khả năng chịu lỗi của hạ tầng AWS. | 27/05/2026 | 27/05/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 5 | - Tìm hiểu AWS Well-Architected Framework và sáu trụ cột thiết kế kiến trúc trên AWS.<br>- Nghiên cứu các tiêu chí đánh giá hệ thống theo các thực tiễn tốt nhất của AWS. | 28/05/2026 | 28/05/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 6 | - Thực hành đánh giá kiến trúc hệ thống bằng AWS Well-Architected Tool.<br>- Áp dụng các khuyến nghị từ AWS Trusted Advisor để cải thiện chi phí, hiệu năng và tính sẵn sàng của hệ thống. | 29/05/2026 | 29/05/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
-Nắm vững tư duy thiết kế và tối ưu hóa hệ thống đám mây chuẩn doanh nghiệp dựa trên 6 trụ cột cốt lõi của Bộ khung kiến trúc AWS Well-Architected.
+### Kết quả đạt được trong tuần 6
 
-Biết cách sử dụng AWS Trusted Advisor để nhanh chóng rà soát toàn bộ tài nguyên, từ đó kịp thời thắt chặt bảo mật, tăng cường khả năng chịu lỗi và cắt giảm lãng phí phần cứng.
-
-Thành thạo kỹ năng theo dõi, phân tích chuyên sâu và dự báo xu hướng chi tiêu đám mây bằng AWS Cost Explorer, biết cách tổ chức và phân loại chi phí thông qua hệ thống thẻ Tags.
-
-Có năng lực tự đánh giá mức độ tuân thủ tiêu chuẩn của hạ tầng, phát hiện các "nợ kỹ thuật" (technical debt) tiềm ẩn và đưa ra phương án cải tiến kiến trúc cụ thể nhờ công cụ AWS Well-Architected Tool.
+- Hiểu được các phương pháp và nguyên tắc tối ưu hóa hệ thống trên AWS nhằm nâng cao hiệu năng vận hành và giảm chi phí sử dụng dịch vụ.
+- Nắm vững các kiến thức nâng cao về tính sẵn sàng (Reliability) và hiệu năng (Performance Efficiency), từ đó hiểu cách xây dựng hệ thống có khả năng mở rộng và hoạt động ổn định.
+- Thực hành sử dụng AWS Trusted Advisor để kiểm tra hệ thống, phát hiện các vấn đề tiềm ẩn và áp dụng các khuyến nghị nhằm tối ưu chi phí, hiệu năng và độ tin cậy.
+- Đánh giá kiến trúc hệ thống theo AWS Well-Architected Framework, hiểu được sáu trụ cột thiết kế và vận dụng các nguyên tắc này để cải thiện chất lượng kiến trúc đám mây.

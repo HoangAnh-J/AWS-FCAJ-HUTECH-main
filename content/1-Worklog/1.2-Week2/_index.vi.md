@@ -1,31 +1,35 @@
 ---
-title: "Nhật ký làm việc Tuần 2"
+title: "Nhật ký công việc Tuần 2"
 date: 2026-07-09
 weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-### Mục tiêu Tuần 2:
+### Mục tiêu tuần 2
 
-* Hiểu và thực hành triển khai các máy chủ ảo cũng như thiết lập môi trường lập trình trên đám mây.
-* Thành thạo các khái niệm lưu trữ dữ liệu nâng cao và cấu hình hosting website tĩnh trên AWS.
+- Thực hành khởi tạo, cấu hình và quản lý máy chủ ảo Amazon EC2.
+- Cấu hình IAM Role cho Amazon EC2 và làm quen với môi trường phát triển AWS Cloud9.
+- Tìm hiểu dịch vụ lưu trữ Amazon S3 và triển khai website tĩnh.
+- Tìm hiểu dịch vụ hỗ trợ khách hàng của AWS (AWS Support).
+- Củng cố kiến thức về AWS Identity and Access Management (IAM).
+- Ôn tập và thực hành các kiến thức cơ bản về mạng với Amazon Virtual Private Cloud (VPC).
 
-### Công việc thực hiện trong tuần:
-| Ngày | Nhiệm vụ | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Tìm hiểu dịch vụ AWS IAM (Identity and Access Management) để quản lý người dùng, nhóm và phân quyền. <br> - Thực hành thiết lập bảo mật đa lớp MFA cho tài khoản Root và tài khoản IAM. | 27/04/2026  | 27/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 3   | - Nghiên cứu kiến thức cơ bản về Amazon EC2: Các loại Instance, cấu trúc AMI, và ổ đĩa lưu trữ EBS. <br> - Thực hành khởi tạo, cấu hình và kết nối vào máy chủ EC2 thông qua giao thức SSH. | 28/04/2026 | 28/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Cấu hình IAM Role cụ thể cho máy chủ EC2 để phân quyền truy cập an toàn tới các dịch vụ AWS khác mà không dùng Access Key. <br> - Làm quen và thiết lập môi trường lập trình đám mây với AWS Cloud9. | 29/04/2026 | 29/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Nghiên cứu giải pháp lưu trữ đối tượng với Amazon S3 (Tìm hiểu về Bucket, Object và cơ chế phân quyền Permission / Policies). | 30/04/2026 | 30/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - Thực hành tải dữ liệu lên Amazon S3, cấu hình Bucket Policy và triển khai hosting một website tĩnh (HTML/CSS) chạy trực tiếp trên S3. | 01/05/2026 | 01/05/2026      | <https://cloudjourney.awsstudygroup.com/> |
+### Các công việc thực hiện trong tuần
 
-### Kết quả đạt được trong Tuần 2:
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| ----- | --------- | ------------ | --------------- | ------------------ |
+| 2 | - Thực hành khởi tạo, cấu hình và quản lý máy chủ ảo Amazon EC2.<br>- Tìm hiểu các loại EC2 Instance, Amazon Machine Image (AMI) và Elastic Block Store (EBS). | 27/04/2026 | 27/04/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 3 | - Cấu hình IAM Role cho Amazon EC2 để truy cập an toàn vào các dịch vụ AWS.<br>- Làm quen và thực hành sử dụng môi trường phát triển AWS Cloud9. | 28/04/2026 | 28/04/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 4 | - Tìm hiểu dịch vụ lưu trữ Amazon S3, bao gồm Bucket, Object và Bucket Policy.<br>- Thực hành tải dữ liệu lên Amazon S3 và triển khai website tĩnh bằng S3 Static Website Hosting. | 29/04/2026 | 29/04/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 5 | - Tìm hiểu dịch vụ AWS Support và các gói hỗ trợ của AWS.<br>- Thực hành tìm kiếm tài liệu, tạo yêu cầu hỗ trợ và xử lý các tình huống kỹ thuật cơ bản. | 30/04/2026 | 30/04/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 6 | - Ôn tập AWS Identity and Access Management (IAM).<br>- Thực hành các kiến thức cơ bản về Amazon VPC, bao gồm VPC, Subnet, Route Table và Internet Gateway. | 01/05/2026 | 01/05/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
-Nắm vững nguyên tắc phân quyền tối thiểu (Least Privilege) thông qua việc tạo và quản lý thành thạo IAM User, Group và các Policy tùy chỉnh.
+### Kết quả đạt được trong tuần 2
 
-Triển khai và quản lý thành công hệ thống máy chủ ảo (EC2), biết cách gắn thêm dung lượng lưu trữ khối (EBS) khi hệ thống có nhu cầu mở rộng.
-
-Làm quen và sử dụng tốt môi trường mã nguồn mở trực tuyến AWS Cloud9 để phục vụ cho các dự án lập trình ứng dụng đám mây.
-
-Khởi tạo thành công các S3 bucket, cấu hình chính sách bảo mật và đưa website tĩnh lên môi trường Internet ổn định bằng tính năng S3 Static Website Hosting.
+- Thực hành thành công việc khởi tạo, cấu hình và quản lý máy chủ ảo Amazon EC2.
+- Cấu hình IAM Role cho EC2 và làm quen với môi trường phát triển AWS Cloud9.
+- Hiểu cách sử dụng Amazon S3 để lưu trữ dữ liệu và triển khai website tĩnh.
+- Nắm được các chức năng cơ bản của AWS Support và cách sử dụng dịch vụ hỗ trợ kỹ thuật của AWS.
+- Củng cố kiến thức về AWS Identity and Access Management (IAM), bao gồm quản lý người dùng, nhóm, vai trò và phân quyền.
+- Hiểu rõ hơn về các thành phần mạng trong Amazon VPC như VPC, Subnet, Route Table và Internet Gateway, tạo nền tảng cho việc triển khai các hệ thống trên AWS trong các tuần tiếp theo.

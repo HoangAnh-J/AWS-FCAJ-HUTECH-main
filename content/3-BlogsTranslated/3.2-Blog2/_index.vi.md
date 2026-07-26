@@ -6,140 +6,137 @@ chapter: false
 pre: " <b> 3.2. </b> "
 ---
 
+# Triển khai kiến trúc Microservices cho hệ thống Smart Parking trên AWS
 
+Sau khi hoàn thành việc thiết kế kiến trúc tổng thể, bước tiếp theo của dự án là triển khai hệ thống Smart Parking theo mô hình **Cloud Native Microservices** trên nền tảng Amazon Web Services (AWS). Thay vì xây dựng toàn bộ chức năng trong một ứng dụng duy nhất, hệ thống được chia thành nhiều dịch vụ độc lập, mỗi dịch vụ đảm nhiệm một nghiệp vụ riêng và có thể triển khai, cập nhật hoặc mở rộng một cách độc lập.
 
-# Xây dựng kiến trúc Microservices cho hệ thống Smart Parking trên AWS
-
-Trong các hệ thống quản lý bãi đỗ xe thông minh, ứng dụng cần xử lý đồng thời nhiều nghiệp vụ như xác thực người dùng, quản lý bãi xe, đặt chỗ, thanh toán, gửi thông báo và cập nhật dữ liệu từ các thiết bị IoT theo thời gian thực. Nếu toàn bộ chức năng được xây dựng trong một ứng dụng đơn khối (Monolithic), việc mở rộng, bảo trì và triển khai sẽ gặp nhiều khó khăn khi số lượng người dùng tăng lên.
-
-Để giải quyết vấn đề này, hệ thống **Smart Parking System on AWS** được thiết kế theo kiến trúc **Cloud Native Microservices**, triển khai trên **Amazon Elastic Container Service (Amazon ECS)** kết hợp với các dịch vụ Event-Driven của AWS nhằm tăng khả năng mở rộng, giảm sự phụ thuộc giữa các thành phần và nâng cao tính sẵn sàng của hệ thống.
+Mô hình này giúp hệ thống linh hoạt hơn, dễ bảo trì và đáp ứng tốt khi số lượng người dùng tăng lên.
 
 ---
 
-# Kiến trúc Microservices
+## Thiết kế các Microservices
 
-Thay vì triển khai toàn bộ chức năng trong một ứng dụng duy nhất, hệ thống được chia thành nhiều Microservice độc lập.
+Hệ thống Smart Parking được chia thành nhiều dịch vụ nghiệp vụ khác nhau, bao gồm:
 
-Các Microservice chính bao gồm:
-
-- Auth Service
+- Authentication Service
 - User Service
 - Parking Service
 - Booking Service
 - Payment Service
 - Notification Service
 
-Mỗi Microservice chỉ đảm nhiệm một nhóm chức năng riêng và giao tiếp với nhau thông qua các sự kiện (Event), giúp hệ thống dễ dàng mở rộng cũng như bảo trì.
+Mỗi dịch vụ được đóng gói bằng Docker và triển khai trên **Amazon ECS**, giúp việc quản lý và vận hành trở nên đơn giản hơn.
 
 ---
 
-# Vì sao lựa chọn Microservices?
+## Vì sao lựa chọn kiến trúc Microservices?
 
-Kiến trúc Microservices mang lại nhiều lợi ích cho hệ thống Smart Parking.
+So với mô hình Monolithic truyền thống, kiến trúc Microservices mang lại nhiều lợi ích:
 
-Các ưu điểm nổi bật gồm:
+- Mỗi dịch vụ có thể phát triển và triển khai độc lập.
+- Dễ dàng mở rộng theo từng chức năng.
+- Giảm ảnh hưởng khi xảy ra lỗi ở một thành phần.
+- Thuận tiện cho việc bảo trì và nâng cấp.
+- Tăng khả năng phát triển song song giữa các nhóm.
 
-- Triển khai độc lập từng dịch vụ.
-- Dễ dàng mở rộng riêng từng Microservice.
-- Giảm ảnh hưởng khi một dịch vụ gặp sự cố.
-- Hỗ trợ nhiều nhóm phát triển song song.
-- Thuận tiện bổ sung các chức năng mới trong tương lai.
-
-Toàn bộ Backend được triển khai trong **Amazon ECS Cluster** thuộc **Private Subnet**, đảm bảo các dịch vụ không truy cập trực tiếp từ Internet.
+Nhờ đó, hệ thống luôn sẵn sàng đáp ứng khi lưu lượng truy cập tăng cao.
 
 ---
 
-# Các Microservice chính
+## Authentication Service
 
-## Auth Service
+Authentication Service chịu trách nhiệm quản lý việc xác thực và phân quyền người dùng.
 
-Auth Service chịu trách nhiệm:
+Các chức năng chính gồm:
 
-- Đăng ký tài khoản.
-- Đăng nhập.
-- Xác thực JWT.
-- Phân quyền người dùng.
+- Đăng ký tài khoản
+- Đăng nhập
+- Xác thực bằng JWT
+- Phân quyền truy cập
 
-Đây là dịch vụ đầu tiên xử lý trước khi người dùng truy cập các chức năng khác của hệ thống.
+Mọi yêu cầu đến hệ thống đều phải được xác thực trước khi truy cập các tài nguyên được bảo vệ.
 
 ---
 
 ## User Service
 
-User Service quản lý:
+User Service quản lý toàn bộ thông tin liên quan đến người dùng.
 
-- Hồ sơ người dùng.
-- Thông tin phương tiện.
-- Lịch sử đặt chỗ.
-- Lịch sử thanh toán.
+Bao gồm:
+
+- Hồ sơ cá nhân
+- Thông tin phương tiện
+- Lịch sử đặt chỗ
+- Lịch sử thanh toán
+
+Việc tách riêng dịch vụ này giúp dễ dàng quản lý dữ liệu người dùng mà không ảnh hưởng đến các chức năng khác.
 
 ---
 
 ## Parking Service
 
-Parking Service là thành phần quan trọng nhất của hệ thống.
+Parking Service là thành phần quan trọng của hệ thống.
 
-Chức năng bao gồm:
+Dịch vụ này đảm nhiệm:
 
-- Quản lý bãi đỗ xe.
-- Quản lý trạng thái các vị trí đỗ.
-- Đồng bộ dữ liệu từ AWS IoT Core.
-- Cập nhật trạng thái bãi xe theo thời gian thực.
+- Quản lý bãi đỗ xe
+- Theo dõi trạng thái chỗ đỗ
+- Cập nhật số lượng chỗ còn trống
+- Đồng bộ dữ liệu với AWS IoT Core
 
-Khi Camera, RFID Reader hoặc ESP32 phát hiện xe ra vào, Parking Service sẽ cập nhật trạng thái Slot trong Amazon RDS.
+Khi camera hoặc đầu đọc RFID phát hiện phương tiện ra vào bãi xe, Parking Service sẽ tự động cập nhật trạng thái chỗ đỗ theo thời gian thực.
 
 ---
 
 ## Booking Service
 
-Booking Service xử lý các nghiệp vụ:
+Booking Service chịu trách nhiệm xử lý các yêu cầu đặt chỗ.
 
-- Đặt chỗ.
-- Hủy đặt chỗ.
-- Kiểm tra vị trí còn trống.
-- Sinh mã QR.
+Các chức năng gồm:
 
-Sau khi đặt chỗ thành công, dịch vụ sẽ phát sinh một sự kiện để các dịch vụ khác tiếp tục xử lý.
+- Đặt chỗ đỗ xe
+- Hủy đặt chỗ
+- Kiểm tra tình trạng chỗ trống
+- Tạo mã QR cho người dùng
+
+Sau khi đặt chỗ thành công, hệ thống sẽ phát sinh một sự kiện để các dịch vụ khác tiếp tục xử lý.
 
 ---
 
 ## Payment Service
 
-Payment Service quản lý:
+Payment Service xử lý các giao dịch thanh toán của người dùng.
 
-- Thanh toán.
-- Hóa đơn.
-- Lịch sử giao dịch.
+Bao gồm:
 
-Kiến trúc được thiết kế để dễ dàng tích hợp với nhiều cổng thanh toán như:
+- Thanh toán trực tuyến
+- Quản lý lịch sử giao dịch
+- Lưu thông tin hóa đơn
 
-- VNPay
-- Stripe
-- PayPal
-- MoMo
+Kiến trúc được thiết kế mở để dễ dàng tích hợp với các cổng thanh toán như VNPay, Stripe, PayPal hoặc MoMo.
 
 ---
 
 ## Notification Service
 
-Notification Service chịu trách nhiệm gửi thông báo đến người dùng.
+Notification Service có nhiệm vụ gửi thông báo đến người dùng.
 
-Bao gồm:
+Các thông báo bao gồm:
 
-- Email xác nhận đặt chỗ.
-- Email thanh toán.
-- Mã QR.
-- Thông báo trạng thái xe ra vào.
+- Xác nhận đặt chỗ
+- Xác nhận thanh toán
+- Gửi mã QR
+- Thông báo trạng thái bãi xe
 
-Dịch vụ sử dụng Amazon SNS và Amazon SES để gửi thông báo.
+Thông báo được gửi thông qua Amazon SNS và Amazon SES.
 
 ---
 
-# Giao tiếp giữa các Microservice
+## Giao tiếp giữa các dịch vụ
 
-Thay vì gọi trực tiếp lẫn nhau, các Microservice giao tiếp theo mô hình **Event-Driven Architecture**.
+Các Microservices không gọi trực tiếp lẫn nhau mà sử dụng mô hình **Event-Driven Architecture**.
 
-Ví dụ luồng xử lý:
+Luồng xử lý điển hình:
 
 Booking Service
 
@@ -153,89 +150,66 @@ AWS Lambda
 
 ↓
 
+Amazon SQS
+
+↓
+
 Notification Service
 
 ↓
 
-Amazon SES
+Amazon SNS / Amazon SES
 
-Cách tiếp cận này giúp giảm sự phụ thuộc giữa các dịch vụ, đồng thời tăng khả năng mở rộng của hệ thống.
+Việc giao tiếp thông qua sự kiện giúp giảm sự phụ thuộc giữa các dịch vụ và tăng khả năng mở rộng của toàn hệ thống.
 
 ---
 
-# Amazon EventBridge
+## Xử lý sự kiện
 
 Amazon EventBridge đóng vai trò là trung tâm tiếp nhận và phân phối các sự kiện.
 
-Một số sự kiện của hệ thống:
+Một số sự kiện thường gặp gồm:
 
-- BookingCreated
-- PaymentCompleted
-- VehicleCheckedIn
-- VehicleCheckedOut
+- Booking Created
+- Payment Completed
+- Vehicle Checked In
+- Vehicle Checked Out
 
-Mỗi sự kiện sẽ được tự động chuyển đến đúng Microservice cần xử lý.
+AWS Lambda sẽ xử lý các tác vụ nền như tạo mã QR hoặc chuẩn bị nội dung thông báo.
 
----
-
-# AWS Lambda
-
-AWS Lambda xử lý các tác vụ nền như:
-
-- Sinh mã QR.
-- Chuẩn bị Email.
-- Xử lý dữ liệu.
-- Đồng bộ thông tin.
-- Kích hoạt Notification.
-
-Lambda chỉ được kích hoạt khi có sự kiện nên giúp tối ưu tài nguyên và giảm chi phí vận hành.
+Trong trường hợp lưu lượng truy cập tăng cao, Amazon SQS sẽ lưu trữ các yêu cầu tạm thời để đảm bảo không bị mất dữ liệu.
 
 ---
 
-# Amazon SQS
+## Triển khai trên Amazon ECS
 
-Amazon Simple Queue Service (Amazon SQS) được sử dụng để xử lý bất đồng bộ.
+Toàn bộ các dịch vụ backend được đóng gói thành Docker Container và triển khai trên Amazon ECS.
 
-Khi lượng người dùng tăng cao, các yêu cầu sẽ được đưa vào Queue trước khi xử lý.
+Việc sử dụng Amazon ECS mang lại nhiều lợi ích như:
 
-Việc sử dụng Amazon SQS giúp:
+- Quản lý container dễ dàng.
+- Tự động khởi động lại dịch vụ khi xảy ra lỗi.
+- Hỗ trợ mở rộng linh hoạt.
+- Đảm bảo tính sẵn sàng cao.
+- Dễ dàng tích hợp với các dịch vụ AWS khác.
 
-- Không mất dữ liệu.
-- Tăng khả năng chịu tải.
-- Giảm nghẽn hệ thống.
-- Đảm bảo xử lý tuần tự.
-
----
-
-# Amazon SNS và Amazon SES
-
-Sau khi Lambda hoàn thành xử lý, Notification Service sẽ sử dụng:
-
-- Amazon SNS để phát thông báo.
-- Amazon SES để gửi Email.
-
-Người dùng sẽ nhận được:
-
-- Email xác nhận đặt chỗ.
-- Email xác nhận thanh toán.
-- QR Code.
-- Thông báo trạng thái bãi xe.
+Nhờ đó, việc triển khai và vận hành hệ thống trở nên hiệu quả hơn.
 
 ---
 
-# Lợi ích của kiến trúc
+## Những lợi ích đạt được
 
-Việc triển khai Amazon ECS kết hợp với Amazon EventBridge, AWS Lambda, Amazon SQS, Amazon SNS và Amazon SES mang lại nhiều lợi ích:
+Sau khi áp dụng kiến trúc Microservices trên AWS, hệ thống đạt được nhiều ưu điểm:
 
-- Dễ dàng mở rộng từng Microservice.
-- Giảm sự phụ thuộc giữa các dịch vụ.
-- Tăng tính sẵn sàng của hệ thống.
-- Xử lý bất đồng bộ hiệu quả.
-- Dễ bảo trì và nâng cấp.
-- Tối ưu chi phí nhờ sử dụng các dịch vụ Managed Services của AWS.
+- Các dịch vụ hoạt động độc lập.
+- Dễ dàng mở rộng khi số lượng người dùng tăng.
+- Nâng cao tính sẵn sàng của hệ thống.
+- Giảm ảnh hưởng khi xảy ra lỗi.
+- Thuận tiện trong quá trình bảo trì và nâng cấp.
+- Tận dụng tốt các dịch vụ quản lý của AWS để giảm chi phí vận hành.
 
 ---
 
-# Kết luận
+## Kết luận
 
-Kiến trúc Cloud Native Microservices kết hợp Event-Driven Architecture giúp hệ thống Smart Parking hoạt động ổn định, linh hoạt và dễ dàng mở rộng. Đây là nền tảng phù hợp để phát triển thêm các tính năng như nhận diện biển số xe bằng AI, phân tích dữ liệu bãi đỗ, dự báo lưu lượng phương tiện và triển khai đa khu vực (Multi-Region) trong tương lai.
+Việc triển khai hệ thống Smart Parking theo kiến trúc Cloud Native Microservices trên Amazon ECS giúp hệ thống trở nên linh hoạt, dễ mở rộng và dễ bảo trì hơn so với mô hình truyền thống. Bằng cách kết hợp các dịch vụ như Amazon ECS, Amazon EventBridge, AWS Lambda, Amazon SQS, Amazon SNS và Amazon SES, hệ thống có thể xử lý các nghiệp vụ một cách hiệu quả, đồng thời đảm bảo khả năng hoạt động ổn định và đáp ứng tốt nhu cầu phát triển trong tương lai.

@@ -1,31 +1,32 @@
 ---
-title: "Nhật ký làm việc Tuần 5"
+title: "Nhật ký công việc Tuần 5"
 date: 2026-07-09
 weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-### Mục tiêu Tuần 5:
+### Mục tiêu tuần 5
 
-* Hiểu các phương pháp luận và chiến lược dịch chuyển đám mây (Mô hình 6 Rs) để chuyển đổi hệ thống từ On-premises lên AWS.
-* Tìm hiểu cách khảo sát hạ tầng hiện tại và thực hiện dịch chuyển cơ sở dữ liệu an toàn, giảm thiểu thời gian gián đoạn.
+- Nghiên cứu các phương pháp và chiến lược dịch chuyển hệ thống doanh nghiệp lên môi trường điện toán đám mây.
+- Thực hành sử dụng AWS Application Discovery Service để khảo sát và đánh giá hạ tầng hiện có.
+- Tìm hiểu AWS Database Migration Service (AWS DMS) và quy trình dịch chuyển cơ sở dữ liệu an toàn.
+- Phân tích các mô hình dịch chuyển gồm Rehost, Replatform, Refactor, Retire, Retain và Repurchase.
 
-### Công việc thực hiện trong tuần:
-| Ngày | Nhiệm vụ | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Tìm hiểu tổng quan về AWS Cloud Migration: <br>&emsp; + Quy trình và các giai đoạn dịch chuyển <br>&emsp; + Chi tiết về chiến lược 6 Rs (Rehost, Replatform, Repurchase, Refactor, Retain, Retire) | 18/05/2026  | 18/05/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 3   | - Nghiên cứu dịch vụ AWS Application Discovery Service: <br>&emsp; + Cách lập kế hoạch dịch chuyển hạ tầng <br>&emsp; + Thu thập dữ liệu cấu hình và hiệu năng từ các máy chủ tại chỗ | 19/05/2026 | 19/05/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tìm hiểu bộ công cụ dịch chuyển Database: <br>&emsp; + Dịch vụ AWS Database Migration Service (DMS) <br>&emsp; + Công cụ chuyển đổi cấu trúc AWS Schema Conversion Tool (SCT) | 20/05/2026 | 20/05/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Nghiên cứu sâu về cơ chế đồng bộ và chuyển dịch cơ sở dữ liệu: <br>&emsp; + Phân biệt Homogeneous và Heterogeneous Migrations <br>&emsp; + Giải pháp giảm thiểu tối đa Downtime của hệ thống | 21/05/2026 | 21/05/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - Thực hành cấu hình dịch chuyển cơ sở dữ liệu: <br>&emsp; + Khởi tạo một AWS DMS Replication Instance <br>&emsp; + Cấu hình Source và Target Endpoints <br>&emsp; + Tạo và giám sát một Database Migration Task | 22/05/2026 | 22/05/2026      | <https://cloudjourney.awsstudygroup.com/> |
+### Các công việc thực hiện trong tuần
 
-### Kết quả đạt được trong Tuần 5:
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| ----- | --------- | ------------ | --------------- | ------------------ |
+| 2 | - Tìm hiểu các phương pháp và chiến lược dịch chuyển hệ thống lên nền tảng AWS.<br>- Nghiên cứu quy trình lập kế hoạch và các bước triển khai dịch chuyển hệ thống doanh nghiệp lên môi trường điện toán đám mây. | 18/05/2026 | 18/05/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 3 | - Thực hành sử dụng AWS Application Discovery Service để khảo sát hạ tầng hiện có.<br>- Thu thập thông tin máy chủ, tài nguyên và mối quan hệ giữa các hệ thống nhằm phục vụ quá trình lập kế hoạch dịch chuyển. | 19/05/2026 | 19/05/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 4 | - Tìm hiểu AWS Database Migration Service (AWS DMS).<br>- Nghiên cứu quy trình dịch chuyển cơ sở dữ liệu giữa các hệ quản trị với thời gian gián đoạn tối thiểu. | 20/05/2026 | 20/05/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 5 | - Phân tích các mô hình dịch chuyển: Rehost, Replatform, Refactor, Retire, Retain và Repurchase.<br>- So sánh ưu điểm, hạn chế và trường hợp áp dụng của từng mô hình trong thực tế. | 21/05/2026 | 21/05/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 6 | - Thực hành cấu hình các tác vụ dịch chuyển với AWS DMS.<br>- Mô phỏng quá trình dịch chuyển dữ liệu từ cơ sở dữ liệu nguồn sang cơ sở dữ liệu đích và theo dõi tiến trình thực hiện. | 22/05/2026 | 22/05/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
-Nắm vững mô hình chiến lược 6 Rs để phân tích, đánh giá và lựa chọn phương án dịch chuyển tối ưu cho từng loại ứng dụng của doanh nghiệp khi lên mây.
+### Kết quả đạt được trong tuần 5
 
-Hiểu cách ứng dụng AWS Application Discovery Service để tự động thu thập thông tin phần cứng, kiểm kê tài nguyên và lập bản đồ phụ thuộc hệ thống một cách chính xác.
-
-Thấu hiểu nguyên lý chuyển đổi cơ sở dữ liệu cùng loại và khác loại nhờ sự phối hợp nhịp nhàng giữa công cụ chuyển đổi sơ đồ AWS SCT và dịch vụ sao chép dữ liệu AWS DMS.
-
-Triển khai thực tế thành công một tác vụ dịch chuyển dữ liệu thử nghiệm, làm chủ kỹ năng cấu hình các Endpoint, quản lý tiến trình Replication Task và xử lý các lỗi kết nối cơ bản.
+- Hiểu được các phương pháp và chiến lược dịch chuyển hệ thống doanh nghiệp lên môi trường điện toán đám mây theo quy trình của AWS.
+- Thực hành sử dụng AWS Application Discovery Service để khảo sát hạ tầng, thu thập thông tin máy chủ và hỗ trợ lập kế hoạch dịch chuyển.
+- Nắm được quy trình hoạt động của AWS Database Migration Service (AWS DMS), hiểu cách dịch chuyển cơ sở dữ liệu an toàn với thời gian gián đoạn tối thiểu.
+- Phân tích được sáu mô hình dịch chuyển gồm Rehost, Replatform, Refactor, Retire, Retain và Repurchase; hiểu ưu, nhược điểm cũng như trường hợp áp dụng của từng mô hình.
+- Thực hành cấu hình các tác vụ dịch chuyển cơ sở dữ liệu bằng AWS DMS và theo dõi quá trình dịch chuyển thành công.

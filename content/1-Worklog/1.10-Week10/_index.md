@@ -6,26 +6,26 @@ chapter: false
 pre: " <b> 1.10. </b> "
 ---
 
-### Week 10 Objectives:
+### Week 10 Objectives
 
-* Research and apply Infrastructure as Code (IaC) methodologies to automate cloud resource provisioning.
-* Explore cloud security monitoring, vulnerability scanning, and compliance management on AWS.
+* Learn Infrastructure as Code (IaC) using AWS CloudFormation and the AWS Cloud Development Kit (AWS CDK).
+* Explore automated security monitoring and vulnerability assessment with Amazon GuardDuty and Amazon Inspector.
+* Practice using AWS Config to track resource configuration changes and evaluate compliance.
+* Assess security vulnerabilities based on recommendations provided by AWS Security Hub.
 
-### Tasks to be carried out this week:
+### Tasks to be carried out this week
+
 | Day | Task | Start Date | Completion Date | Reference Material |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Study Infrastructure as Code with AWS CloudFormation: <br>&emsp; + Learn about Templates, Stacks, and Change Sets <br>&emsp; + Practice writing resource configurations in YAML/JSON formats | 22/06/2026  | 22/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 3   | - Research the AWS Cloud Development Kit (CDK): <br>&emsp; + Understand CDK Constructs and Stacks <br>&emsp; + Explore using programming languages (TypeScript/Python) to define infrastructure | 23/06/2026 | 23/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Learn automated security monitoring and threat detection services: <br>&emsp; + Study malicious behavior detection with Amazon GuardDuty <br>&emsp; + Explore automated vulnerability scanning with Amazon Inspector | 24/06/2026 | 24/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Research configuration management and compliance auditing solutions: <br>&emsp; + Explore resource tracking and history logging with AWS Config <br>&emsp; + Setup custom AWS Config Rules to automate compliance checks | 25/06/2026 | 25/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - Hands-on Lab: <br>&emsp; + Write an AWS CDK script to automate a full VPC network and EC2 instance rollout <br>&emsp; + Enable Amazon GuardDuty to monitor unauthorized access behaviors on the newly created stack | 26/06/2026 | 26/06/2026      | <https://cloudjourney.awsstudygroup.com/> |
+| --- | --- | --- | --- | --- |
+| 2 | - Study Infrastructure as Code (IaC) using AWS CloudFormation.<br>- Learn how to define and provision cloud infrastructure using CloudFormation templates. | 22/06/2026 | 22/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 3 | - Explore the AWS Cloud Development Kit (AWS CDK).<br>- Learn how to define cloud infrastructure using programming languages and automate resource deployment. | 23/06/2026 | 23/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 4 | - Study Amazon GuardDuty and Amazon Inspector.<br>- Learn how to detect security threats and automatically identify vulnerabilities in AWS resources. | 24/06/2026 | 24/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 5 | - Practice configuring AWS Config.<br>- Track configuration changes of AWS resources and evaluate compliance with security standards. | 25/06/2026 | 25/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 6 | - Explore AWS Security Hub and review security findings.<br>- Assess identified vulnerabilities and apply recommended security best practices to improve the cloud environment. | 26/06/2026 | 26/06/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
-### Week 10 Achievements:
+### Week 10 Achievements
 
-Gained a strong foundation in Infrastructure as Code (IaC), allowing rapid deployment and reuse of system blueprints using AWS CloudFormation.
-
-Proficient in using AWS CDK to programmatically provision cloud infrastructure with familiar coding languages, accelerating project deployment speed.
-
-Understood the continuous assessment features of Amazon GuardDuty and Amazon Inspector to actively identify system vulnerabilities and early threat indicators.
-
-Mastered AWS Config for maintaining resource configuration history, ensuring the infrastructure consistently adheres to organizational security standards.
+- Gained practical knowledge of Infrastructure as Code (IaC) using AWS CloudFormation and AWS CDK to automate cloud infrastructure deployment.
+- Understood how Amazon GuardDuty and Amazon Inspector continuously monitor AWS environments and identify potential security threats and vulnerabilities.
+- Successfully configured AWS Config to track resource configuration changes and evaluate compliance with organizational security requirements.
+- Used AWS Security Hub to review security findings, analyze vulnerabilities, and apply AWS security recommendations to strengthen the overall cloud infrastructure.

@@ -1,31 +1,32 @@
 ---
-title: "Nhật ký làm việc Tuần 1"
+title: "Nhật ký công việc Tuần 1"
 date: 2026-07-09
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-### Mục tiêu Tuần 1:
+### Mục tiêu tuần 1
 
-* Kết nối và làm quen với các thành viên trong dự án First Cloud Journey.
-* Hiểu các dịch vụ AWS cơ bản, cách sử dụng bảng điều khiển quản lý (Console) và quản lý chi phí đám mây.
+- Làm quen với môi trường AWS và giao diện AWS Management Console.
+- Tạo tài khoản AWS và tìm hiểu cách quản lý chi phí sử dụng dịch vụ.
+- Nghiên cứu dịch vụ AWS Identity and Access Management (IAM) và các biện pháp bảo mật tài khoản.
+- Tìm hiểu kiến thức cơ bản về Amazon Virtual Private Cloud (Amazon VPC) và mô hình mạng trên nền tảng AWS.
 
-### Công việc thực hiện trong tuần:
-| Ngày | Nhiệm vụ | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCJ <br> - Đọc và ghi chú các quy định, nội quy của đơn vị thực tập | 20/04/2026  | 20/04/2026      | |
-| 3   | Tìm hiểu về nền tảng đám mây AWS và khám phá các nhóm dịch vụ cốt lõi (Tính toán - Compute, Lưu trữ - Storage, Mạng - Networking, Cơ sở dữ liệu - Database). | 21/04/2026 | 21/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Khởi tạo tài khoản AWS Free Tier <br> - Thiết lập và cấu hình AWS Budgets để quản lý chi phí và tránh các khoản phí phát sinh ngoài ý muốn. | 22/04/2026 | 22/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu các kiến thức cơ bản về mạng đám mây với Amazon VPC. Nghiên cứu các thành phần mạng cơ bản: Subnet, Route Table, và Internet Gateway. | 23/04/2026 | 24/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - Thực hành cấu hình hệ thống mạng đám mây ảo với Amazon VPC <br> - Triển khai và kết nối các thành phần mạng cốt lõi: Subnet, Route Table, và Internet Gateway. | 24/04/2026 | 25/04/2026      | <https://cloudjourney.awsstudygroup.com/> |
+### Các công việc thực hiện trong tuần
 
-### Kết quả đạt được trong Tuần 1:
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| ----- | --------- | ------------ | --------------- | ------------------ |
+| 2 | - Tạo tài khoản AWS.<br>- Làm quen với giao diện AWS Management Console và các dịch vụ cơ bản của AWS. | 20/04/2026 | 20/04/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 3 | - Thiết lập AWS Budgets để theo dõi và quản lý chi phí sử dụng dịch vụ.<br>- Tìm hiểu các phương pháp quản lý chi phí trên AWS. | 21/04/2026 | 21/04/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 4 | - Nghiên cứu dịch vụ AWS Identity and Access Management (IAM).<br>- Thực hành tạo User, Group, gán Policy và kích hoạt xác thực đa yếu tố (MFA). | 22/04/2026 | 22/04/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 5 | - Tìm hiểu kiến thức cơ bản về Amazon VPC.<br>- Nghiên cứu các thành phần mạng như VPC, Subnet, Route Table và Internet Gateway. | 23/04/2026 | 23/04/2026 | <https://cloudjourney.awsstudygroup.com/> |
+| 6 | - Thực hành cấu hình môi trường mạng cơ bản với Amazon VPC.<br>- Tạo và kết nối Subnet, Route Table và Internet Gateway để hiểu cách các thành phần mạng hoạt động. | 24/04/2026 | 24/04/2026 | <https://cloudjourney.awsstudygroup.com/> |
 
-Kết nối thành công với đội ngũ hướng dẫn (Mentors) của FCJ và nắm rõ lộ trình học tập.
+### Kết quả đạt được trong tuần 1
 
-Hiểu về hạ tầng toàn cầu của AWS và thành thạo các mô hình dịch vụ điện toán đám mây cốt lõi.
-
-Khởi tạo thành công tài khoản AWS Free Tier và thiết lập cảnh báo ngân sách bằng AWS Budgets để theo dõi chi phí sử dụng hàng ngày.
-
-Đạt được kiến thức nền tảng vững chắc về Amazon VPC và hiểu cách các mạng ảo cô lập, bảo vệ tài nguyên trên đám mây an toàn.
+- Tạo thành công tài khoản AWS và làm quen với giao diện AWS Management Console.
+- Thiết lập AWS Budgets để theo dõi mức sử dụng dịch vụ và quản lý chi phí hiệu quả.
+- Hiểu được cách sử dụng AWS Identity and Access Management (IAM), thực hành tạo User, Group, gán Policy và kích hoạt xác thực đa yếu tố (MFA) nhằm tăng cường bảo mật tài khoản.
+- Nắm vững các khái niệm cơ bản về Amazon Virtual Private Cloud (Amazon VPC), bao gồm VPC, Subnet, Route Table và Internet Gateway.
+- Thực hành xây dựng môi trường mạng cơ bản trên AWS, tạo nền tảng cho việc triển khai các dịch vụ và ứng dụng trong những tuần tiếp theo.
